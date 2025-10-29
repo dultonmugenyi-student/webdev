@@ -1,0 +1,28 @@
+.container{
+    padding: 0px;
+    margin: auto;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 23px;
+    font-style: normal;
+    display: grid;
+    grid-template-columns: max-content;
+    justify-content: center;
+    gap: 23px;
+    background-color: aqua;
+    border-radius: 12px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(240, 240, 240);
+    box-shadow: 2px;
+    border-color: rgb(200, 200, 200);
+    border-radius: 12px;
+    width: 500px;
+    height: 300px;
+    position: relative;
+    gap: 80px;
+    justify-content: left;
+    border-radius: 12px;
+   
+}
